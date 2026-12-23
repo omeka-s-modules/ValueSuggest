@@ -35,7 +35,7 @@ class Module extends AbstractModule
         $conn = $services->get('Omeka\Connection');
         if (Comparator::lessThan($oldVersion, '1.16.1')) {
             // OCLC VIAF URIs were invalid. Fix them here.
-            $conn->exec("UPDATE value SET uri = REPLACE(uri, 'www.viaf.org', 'viaf.org') WHERE type = 'valuesuggest:oclc:viaf';");
+            $conn->executeStatement("UPDATE value SET uri = REPLACE(uri, 'www.viaf.org', 'viaf.org') WHERE type = 'valuesuggest:oclc:viaf';");
         }
     }
 
