@@ -12,7 +12,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-06 20:15-0500\n"
+"POT-Creation-Date: 2026-12-23 11:08-0500\n"
 "PO-Revision-Date: 2017-09-14 20:16+0000\n"
 "Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2026\n"
 "Language-Team: Italian (https://app.transifex.com/omeka/teams/14184/it/)\n"
@@ -914,7 +914,7 @@ msgstr ""
 
 #: src/Form/ConfigForm.php:26
 msgid "GeoNames username"
-msgstr ""
+msgstr "Nome utente GeoNames"
 
 #: src/Form/ConfigForm.php:28
 #, php-format
@@ -922,3 +922,6 @@ msgid ""
 "GeoNames limits how many searches each username can make, so we recommend "
 "using your own. Get a free account at %s and enter its username here."
 msgstr ""
+"GeoNames limita quante ricerca possono essere effettuate da ogni nome "
+"utente, quindi raccomandiamo di usarne uno proprio. Crea un account gratuito"
+" su %s e inserisci il nome utente qui."

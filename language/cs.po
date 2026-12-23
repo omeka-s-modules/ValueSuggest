@@ -1,0 +1,961 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Martin Slavík <martin.d.slavik@gmail.com>, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 11:08-0500\n"
+"PO-Revision-Date: 2017-09-14 20:16+0000\n"
+"Last-Translator: Martin Slavík <martin.d.slavik@gmail.com>, 2026\n"
+"Language-Team: Czech (https://app.transifex.com/omeka/teams/14184/cs/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: cs\n"
+"Plural-Forms: nplurals=4; plural=(n == 1 && n % 1 == 0) ? 0 : (n >= 2 && n <= 4 && n % 1 == 0) ? 1: (n % 1 != 0 ) ? 2 : 3;\n"
+
+#: view/common/data-type/suggested.phtml:25
+msgid "Remove URI"
+msgstr "Odebrat URI"
+
+#: src/Service/UnescoDataTypeFactory.php:12
+msgid "UNESCO: Tesauro"
+msgstr "UNESCO: Tesauro"
+
+#: src/Service/UnescoDataTypeFactory.php:16
+msgid "UNESCO: Nomenclatura de Ciencia y Tecnología"
+msgstr "UNESCO: Nomenclatura de Ciencia y Tecnología"
+
+#: src/Service/UnescoDataTypeFactory.php:20
+msgid "UNESCO: Biblioteca Digital Floridablanca"
+msgstr "UNESCO: Biblioteca Digital Floridablanca"
+
+#: src/Service/OmekaDataTypeFactory.php:12
+msgid "Omeka: Property"
+msgstr "Omeka: Vlastnost"
+
+#: src/Service/OmekaDataTypeFactory.php:15
+msgid "Omeka: Property / Resource template"
+msgstr "Omeka: Vlastnost / šablona zdroje"
+
+#: src/Service/OmekaDataTypeFactory.php:18
+msgid "Omeka: Property / Resource class"
+msgstr "Omeka: Vlastnost / třída zdroje"
+
+#: src/Service/PbcoreDataTypeFactory.php:12
+msgid "PBCore: pbcoreAssetType"
+msgstr "PBCore: pbcoreAssetType"
+
+#: src/Service/PbcoreDataTypeFactory.php:16
+msgid "PBCore: @dateType"
+msgstr "PBCore: @dateType"
+
+#: src/Service/PbcoreDataTypeFactory.php:20
+msgid "PBCore: @titleType"
+msgstr "PBCore: @titleType"
+
+#: src/Service/PbcoreDataTypeFactory.php:24
+msgid "PBCore: @descriptionType"
+msgstr "PBCore: @descriptionType"
+
+#: src/Service/PbcoreDataTypeFactory.php:28
+msgid "PBCore: pbcoreRelationType"
+msgstr "PBCore: pbcoreRelationType"
+
+#: src/Service/PbcoreDataTypeFactory.php:32
+msgid "PBCore: instantiationRelationType"
+msgstr "PBCore: instantiationRelationType"
+
+#: src/Service/PbcoreDataTypeFactory.php:36
+msgid "PBCore: creatorRole and contributorRole"
+msgstr "PBCore: creatorRole a contributorRole"
+
+#: src/Service/PbcoreDataTypeFactory.php:40
+msgid "PBCore: publisherRole"
+msgstr "PBCore: publisherRole"
+
+#: src/Service/PbcoreDataTypeFactory.php:44
+msgid "PBCore: instantiationPhysical: Audio"
+msgstr "PBCore: instantiationPhysical: Audio"
+
+#: src/Service/PbcoreDataTypeFactory.php:48
+msgid "PBCore: instantiationPhysical: Film"
+msgstr "PBCore: instantiationPhysical: Film"
+
+#: src/Service/PbcoreDataTypeFactory.php:52
+msgid "PBCore: instantiationPhysical: Video"
+msgstr "PBCore: instantiationPhysical: Video"
+
+#: src/Service/PbcoreDataTypeFactory.php:56
+msgid "PBCore: instantiationMediaType"
+msgstr "PBCore: instantiationMediaType"
+
+#: src/Service/PbcoreDataTypeFactory.php:60
+msgid "PBCore: instantiationGenerations"
+msgstr "PBCore: instantiationGenerations"
+
+#: src/Service/RdaDataTypeFactory.php:12
+msgid "RDA: Aspect Ratio Designation"
+msgstr "RDA: Označení poměru stran"
+
+#: src/Service/RdaDataTypeFactory.php:16
+msgid "RDA: Bibliographic Format"
+msgstr "RDA: Bibliografický formát"
+
+#: src/Service/RdaDataTypeFactory.php:20
+msgid "RDA: Broadcast Standard"
+msgstr "RDA: Standard vysílání"
+
+#: src/Service/RdaDataTypeFactory.php:24
+msgid "RDA: Carrier Extent Unit"
+msgstr "RDA: Jednotka rozsahu nosiče"
+
+#: src/Service/RdaDataTypeFactory.php:28
+msgid "RDA: Carrier Type"
+msgstr "RDA: Typ nosiče"
+
+#: src/Service/RdaDataTypeFactory.php:32
+msgid "RDA: Cartographic Data Type"
+msgstr "RDA: Typ kartografických dat"
+
+#: src/Service/RdaDataTypeFactory.php:36
+msgid "RDA: Collection Accrual Method"
+msgstr "RDA: Způsob doplňování sbírky"
+
+#: src/Service/RdaDataTypeFactory.php:40
+msgid "RDA: Collection Accrual Policy"
+msgstr "RDA: Pravidla doplňování sbírky"
+
+#: src/Service/RdaDataTypeFactory.php:44
+msgid "RDA: Colour Content"
+msgstr "RDA: Barevný obsah"
+
+#: src/Service/RdaDataTypeFactory.php:48
+msgid "RDA: Configuration of Playback Channels"
+msgstr "RDA: Konfigurace kanálů přehrávání"
+
+#: src/Service/RdaDataTypeFactory.php:52
+msgid "RDA: Content Type"
+msgstr "RDA: Typ obsahu"
+
+#: src/Service/RdaDataTypeFactory.php:56
+msgid "RDA: Extension Plan"
+msgstr "RDA: Plán rozšíření"
+
+#: src/Service/RdaDataTypeFactory.php:60
+msgid "RDA: Conventional Collective Title"
+msgstr "RDA: Konvenční souborný název"
+
+#: src/Service/RdaDataTypeFactory.php:64
+msgid "RDA: File Type"
+msgstr "RDA: Typ souboru"
+
+#: src/Service/RdaDataTypeFactory.php:68
+msgid "RDA: Font Size"
+msgstr "RDA: Velikost písma"
+
+#: src/Service/RdaDataTypeFactory.php:72
+msgid "RDA: Form of Musical Notation"
+msgstr "RDA: Forma hudební notace"
+
+#: src/Service/RdaDataTypeFactory.php:76
+msgid "RDA: Form of Notated Movement"
+msgstr "RDA: Forma pohybové notace"
+
+#: src/Service/RdaDataTypeFactory.php:80
+msgid "RDA: Form of Tactile Notation"
+msgstr "RDA: Forma hmatové notace"
+
+#: src/Service/RdaDataTypeFactory.php:84
+msgid "RDA: Format of Notated Music"
+msgstr "RDA: Formát notovaného hudebního díla"
+
+#: src/Service/RdaDataTypeFactory.php:88
+msgid "RDA: Frequency"
+msgstr "RDA: Periodicita"
+
+#: src/Service/RdaDataTypeFactory.php:92
+msgid "RDA: Generation"
+msgstr "RDA: Generace"
+
+#: src/Service/RdaDataTypeFactory.php:96
+msgid "RDA: Groove Pitch of an Analog Cylinder"
+msgstr "RDA: Hustota drážek analogového válce"
+
+#: src/Service/RdaDataTypeFactory.php:100
+msgid "RDA: Groove Width of an Analog Disc"
+msgstr "RDA: Šířka drážky analogové desky"
+
+#: src/Service/RdaDataTypeFactory.php:104
+msgid "RDA: Illustrative Content"
+msgstr "RDA: Ilustrační obsah"
+
+#: src/Service/RdaDataTypeFactory.php:108
+msgid "RDA: Interactivity Mode"
+msgstr "RDA: Režim interaktivity"
+
+#: src/Service/RdaDataTypeFactory.php:112
+msgid "RDA: Layout"
+msgstr "RDA: Rozvržení"
+
+#: src/Service/RdaDataTypeFactory.php:116
+msgid "RDA: Linked Data Work"
+msgstr "RDA: Dílo propojených dat"
+
+#: src/Service/RdaDataTypeFactory.php:120
+msgid "RDA: Material"
+msgstr "RDA: Materiál"
+
+#: src/Service/RdaDataTypeFactory.php:124
+msgid "RDA: Media Type"
+msgstr "RDA: Typ média"
+
+#: src/Service/RdaDataTypeFactory.php:128
+msgid "RDA: Mode of Issuance"
+msgstr "RDA: Způsob vydání"
+
+#: src/Service/RdaDataTypeFactory.php:132
+msgid "RDA: Polarity"
+msgstr "RDA: Polarita"
+
+#: src/Service/RdaDataTypeFactory.php:136
+msgid "RDA: Presentation Format"
+msgstr "RDA: Prezentační formát"
+
+#: src/Service/RdaDataTypeFactory.php:140
+msgid "RDA: Production Method"
+msgstr "RDA: Způsob výroby"
+
+#: src/Service/RdaDataTypeFactory.php:144
+msgid "RDA: Recording Medium"
+msgstr "RDA: Médium záznamu"
+
+#: src/Service/RdaDataTypeFactory.php:148
+msgid "RDA: Recording Methods"
+msgstr "RDA: Metody záznamu"
+
+#: src/Service/RdaDataTypeFactory.php:152
+msgid "RDA: Recording Sources"
+msgstr "RDA: Zdroje záznamu"
+
+#: src/Service/RdaDataTypeFactory.php:156
+msgid "RDA: Reduction Ratio Designation"
+msgstr "RDA: Označení poměru zmenšení"
+
+#: src/Service/RdaDataTypeFactory.php:160
+msgid "RDA: Regional Encoding"
+msgstr "RDA: Regionální kódování"
+
+#: src/Service/RdaDataTypeFactory.php:164
+msgid "RDA: Scale Designation"
+msgstr "RDA: Označení měřítka"
+
+#: src/Service/RdaDataTypeFactory.php:168
+msgid "RDA: Sound Content"
+msgstr "RDA: Zvukový obsah"
+
+#: src/Service/RdaDataTypeFactory.php:172
+msgid "RDA: Special Playback Characteristics"
+msgstr "RDA: Speciální charakteristiky přehrávání"
+
+#: src/Service/RdaDataTypeFactory.php:176
+msgid "RDA: Status of Identification"
+msgstr "RDA: Stav identifikace"
+
+#: src/Service/RdaDataTypeFactory.php:180
+msgid "RDA: Terms"
+msgstr "RDA: Termíny"
+
+#: src/Service/RdaDataTypeFactory.php:184
+msgid "RDA: Track Configuration"
+msgstr "RDA: Konfigurace stop"
+
+#: src/Service/RdaDataTypeFactory.php:188
+msgid "RDA: Type Of Binding"
+msgstr "RDA: Typ vazby"
+
+#: src/Service/RdaDataTypeFactory.php:192
+msgid "RDA: Type of Recording"
+msgstr "RDA: Typ záznamu"
+
+#: src/Service/RdaDataTypeFactory.php:196
+msgid "RDA: Unit of Time"
+msgstr "RDA: Jednotka času"
+
+#: src/Service/RdaDataTypeFactory.php:200
+msgid "RDA: User Tasks"
+msgstr "RDA: Uživatelské úlohy"
+
+#: src/Service/RdaDataTypeFactory.php:204
+msgid "RDA: Video Format"
+msgstr "RDA: Formát videa"
+
+#: src/Service/RdaDataTypeFactory.php:208
+msgid "RDA:  Gender"
+msgstr "RDA: Gender"
+
+#: src/Service/RdaDataTypeFactory.php:212
+msgid "RDA: Character"
+msgstr "RDA: Charakter"
+
+#: src/Service/RdaDataTypeFactory.php:216
+msgid "RDA: Extension Mode"
+msgstr "RDA: Režim rozšíření"
+
+#: src/Service/RdaDataTypeFactory.php:220
+msgid "RDA: Extension Requirement"
+msgstr "RDA: Požadavek na rozšíření"
+
+#: src/Service/RdaDataTypeFactory.php:224
+msgid "RDA: Extension Termination"
+msgstr "RDA: Ukončení rozšíření"
+
+#: src/Service/RdaDataTypeFactory.php:228
+msgid "RDA: Housing Format"
+msgstr "RDA: Formát obalu"
+
+#: src/Service/RdaDataTypeFactory.php:232
+msgid "RDA: Image Dimensionality"
+msgstr "RDA: Dimenzionalita obrazu"
+
+#: src/Service/RdaDataTypeFactory.php:236
+msgid "RDA: Image Movement"
+msgstr "RDA: Pohyb obrazu"
+
+#: src/Service/RdaDataTypeFactory.php:240
+msgid "RDA: Interaction"
+msgstr "RDA: Interakce"
+
+#: src/Service/RdaDataTypeFactory.php:244
+msgid "RDA: Intermediation Tool"
+msgstr "RDA: Zprostředkující nástroj"
+
+#: src/Service/RdaDataTypeFactory.php:248
+msgid "RDA: Revision Mode"
+msgstr "RDA: Režim revize"
+
+#: src/Service/RdaDataTypeFactory.php:252
+msgid "RDA: Revision Requirement"
+msgstr "RDA: Požadavek na revizi"
+
+#: src/Service/RdaDataTypeFactory.php:256
+msgid "RDA: Revision Termination"
+msgstr "RDA: Ukončení revize"
+
+#: src/Service/RdaDataTypeFactory.php:260
+msgid "RDA: Sensory Mode"
+msgstr "RDA: Smyslový režim"
+
+#: src/Service/RdaDataTypeFactory.php:264
+msgid "RDA: Storage Medium Format"
+msgstr "RDA: Formát paměťového média"
+
+#: src/Service/IdRefDataTypeFactory.php:14
+msgid "IdRef: All"
+msgstr "IdRef: Vše"
+
+#: src/Service/IdRefDataTypeFactory.php:18
+msgid "IdRef: Person names"
+msgstr "IdRef: Osobní jména"
+
+#: src/Service/IdRefDataTypeFactory.php:22
+msgid "IdRef: Collectivities"
+msgstr "IdRef: Korporace"
+
+#: src/Service/IdRefDataTypeFactory.php:26
+msgid "IdRef: Conferences"
+msgstr "IdRef: Konference"
+
+#: src/Service/IdRefDataTypeFactory.php:30
+msgid "IdRef: Subjects"
+msgstr "IdRef: Předmětová hesla"
+
+#: src/Service/IdRefDataTypeFactory.php:34
+msgid "IdRef: Subjects Rameau"
+msgstr "IdRef: Předmětová hesla Rameau"
+
+#: src/Service/IdRefDataTypeFactory.php:38
+msgid "IdRef: Subjects F-MeSH"
+msgstr "IdRef: Předmětová hesla F-MeSH"
+
+#: src/Service/IdRefDataTypeFactory.php:42
+msgid "IdRef: Geography"
+msgstr "IdRef: Geografické názvy"
+
+#: src/Service/IdRefDataTypeFactory.php:46
+msgid "IdRef: Family names"
+msgstr "IdRef: Rodová jména"
+
+#: src/Service/IdRefDataTypeFactory.php:50
+msgid "IdRef: Uniform titles"
+msgstr "IdRef: Unifikované názvy"
+
+#: src/Service/IdRefDataTypeFactory.php:54
+msgid "IdRef: Authors-Titles"
+msgstr "IdRef: Autoři–názvy"
+
+#: src/Service/IdRefDataTypeFactory.php:58
+msgid "IdRef: Trademarks"
+msgstr "IdRef: Ochranné známky"
+
+#: src/Service/IdRefDataTypeFactory.php:62
+msgid "IdRef: PPN id"
+msgstr "IdRef: ID PPN"
+
+#: src/Service/IdRefDataTypeFactory.php:66
+msgid "IdRef: Library registry (RCR)"
+msgstr "IdRef: Registr knihoven (RCR)"
+
+#: src/Service/McDataTypeFactory.php:12
+msgid ""
+"Ministère de la Culture: Catégories techniques et domaines - Inventaire/MH"
+msgstr ""
+"Ministère de la Culture: Catégories techniques et domaines - Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:16
+msgid ""
+"Ministère de la Culture: Domaines archivistiques pour l'indexation des "
+"circulaires"
+msgstr ""
+"Ministère de la Culture: Domaines archivistiques pour l'indexation des "
+"circulaires"
+
+#: src/Service/McDataTypeFactory.php:20
+msgid ""
+"Ministère de la Culture: Etat de conservation du patrimoine mobilier - "
+"Inventaire/MH"
+msgstr ""
+"Ministère de la Culture: Etat de conservation du patrimoine mobilier - "
+"Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:24
+msgid ""
+"Ministère de la Culture: Inscriptions, marques, emblématique et poinçons - "
+"Inventaire/MH"
+msgstr ""
+"Ministère de la Culture: Inscriptions, marques, emblématique et poinçons - "
+"Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:28
+msgid ""
+"Ministère de la Culture: Liste d'autorité Actions pour l'indexation des "
+"archives locales"
+msgstr ""
+"Ministère de la Culture: Liste d'autorité Actions pour l'indexation des "
+"archives locales"
+
+#: src/Service/McDataTypeFactory.php:32
+msgid ""
+"Ministère de la Culture: Liste d'autorité Contexte historique pour "
+"l'indexation des archives locales"
+msgstr ""
+"Ministère de la Culture: Liste d'autorité Contexte historique pour "
+"l'indexation des archives locales"
+
+#: src/Service/McDataTypeFactory.php:36
+msgid ""
+"Ministère de la Culture: Liste d'autorité Typologie documentaire pour "
+"l'indexation des archives locales"
+msgstr ""
+"Ministère de la Culture: Liste d'autorité Typologie documentaire pour "
+"l'indexation des archives locales"
+
+#: src/Service/McDataTypeFactory.php:40
+msgid "Ministère de la Culture: Liste d'autorités Auteurs - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Auteurs - Joconde"
+
+#: src/Service/McDataTypeFactory.php:44
+msgid "Ministère de la Culture: Liste d'autorités Domaines - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Domaines - Joconde"
+
+#: src/Service/McDataTypeFactory.php:48
+msgid "Ministère de la Culture: Liste d'autorités Découverte - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Découverte - Joconde"
+
+#: src/Service/McDataTypeFactory.php:52
+msgid "Ministère de la Culture: Liste d'autorités Dénomination - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Dénomination - Joconde"
+
+#: src/Service/McDataTypeFactory.php:56
+msgid "Ministère de la Culture: Liste d'autorités Genèse - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Genèse - Joconde"
+
+#: src/Service/McDataTypeFactory.php:60
+msgid "Ministère de la Culture: Liste d'autorités Inscriptions - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Inscriptions - Joconde"
+
+#: src/Service/McDataTypeFactory.php:64
+msgid "Ministère de la Culture: Liste d'autorités Lieux - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Lieux - Joconde"
+
+#: src/Service/McDataTypeFactory.php:68
+msgid "Ministère de la Culture: Liste d'autorités Localisation - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Localisation - Joconde"
+
+#: src/Service/McDataTypeFactory.php:72
+msgid "Ministère de la Culture: Liste d'autorités Périodes - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Périodes - Joconde"
+
+#: src/Service/McDataTypeFactory.php:76
+msgid "Ministère de la Culture: Liste d'autorités Représentation - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Représentation - Joconde"
+
+#: src/Service/McDataTypeFactory.php:80
+msgid ""
+"Ministère de la Culture: Liste d'autorités Sources de la représentation - "
+"Joconde"
+msgstr ""
+"Ministère de la Culture: Liste d'autorités Sources de la représentation - "
+"Joconde"
+
+#: src/Service/McDataTypeFactory.php:84
+msgid "Ministère de la Culture: Liste d'autorités Techniques – Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Techniques – Joconde"
+
+#: src/Service/McDataTypeFactory.php:88
+msgid "Ministère de la Culture: Liste d'autorités Utilisation - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Utilisation - Joconde"
+
+#: src/Service/McDataTypeFactory.php:92
+msgid "Ministère de la Culture: Liste d'autorités Écoles - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Écoles - Joconde"
+
+#: src/Service/McDataTypeFactory.php:96
+msgid "Ministère de la Culture: Liste d'autorités Époques - Joconde"
+msgstr "Ministère de la Culture: Liste d'autorités Époques - Joconde"
+
+#: src/Service/McDataTypeFactory.php:100
+msgid "Ministère de la Culture: Matériau de la couverture - Inventaire/MH"
+msgstr "Ministère de la Culture: Matériau de la couverture - Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:104
+msgid ""
+"Ministère de la Culture: Matériau du gros-oeuvre et mise en oeuvre - "
+"Inventaire/MH"
+msgstr ""
+"Ministère de la Culture: Matériau du gros-oeuvre et mise en oeuvre - "
+"Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:108
+msgid ""
+"Ministère de la Culture: Matériaux et techniques du patrimoine mobilier - "
+"Inventaire/MH"
+msgstr ""
+"Ministère de la Culture: Matériaux et techniques du patrimoine mobilier - "
+"Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:112
+msgid "Ministère de la Culture: Nomenclatures HADOC"
+msgstr "Ministère de la Culture: Nomenclatures HADOC"
+
+#: src/Service/McDataTypeFactory.php:116
+msgid ""
+"Ministère de la Culture: Référentiel de communicabilité des archives "
+"publiques"
+msgstr ""
+"Ministère de la Culture: Référentiel de communicabilité des archives "
+"publiques"
+
+#: src/Service/McDataTypeFactory.php:120
+msgid ""
+"Ministère de la Culture: Stade de la création des objets mobiliers - "
+"Inventaire/MH"
+msgstr ""
+"Ministère de la Culture: Stade de la création des objets mobiliers - "
+"Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:124
+msgid ""
+"Ministère de la Culture: Statut de la propriété des Biens culturels - "
+"Inventaire/MH"
+msgstr ""
+"Ministère de la Culture: Statut de la propriété des Biens culturels - "
+"Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:128
+msgid "Ministère de la Culture: Techniques photographiques"
+msgstr "Ministère de la Culture: Techniques photographiques"
+
+#: src/Service/McDataTypeFactory.php:132
+msgid ""
+"Ministère de la Culture: Thésaurus de la désignation des objets mobiliers"
+msgstr ""
+"Ministère de la Culture: Thésaurus de la désignation des objets mobiliers"
+
+#: src/Service/McDataTypeFactory.php:136
+msgid ""
+"Ministère de la Culture: Thésaurus de la désignation des œuvres "
+"architecturales et des espaces aménagés"
+msgstr ""
+"Ministère de la Culture: Thésaurus de la désignation des œuvres "
+"architecturales et des espaces aménagés"
+
+#: src/Service/McDataTypeFactory.php:140
+msgid ""
+"Ministère de la Culture: Thésaurus-matières pour l'indexation des archives "
+"locales"
+msgstr ""
+"Ministère de la Culture: Thésaurus-matières pour l'indexation des archives "
+"locales"
+
+#: src/Service/McDataTypeFactory.php:144
+msgid "Ministère de la Culture: Type de la couverture - Inventaire/MH"
+msgstr "Ministère de la Culture: Type de la couverture - Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:148
+msgid "Ministère de la Culture: Type de protection MH - Inventaire/MH"
+msgstr "Ministère de la Culture: Type de protection MH - Inventaire/MH"
+
+#: src/Service/McDataTypeFactory.php:152
+msgid ""
+"Ministère de la Culture: Vocabulaire des activités des entités productrices "
+"d'archives"
+msgstr ""
+"Ministère de la Culture: Vocabulaire des activités des entités productrices "
+"d'archives"
+
+#: src/Service/McDataTypeFactory.php:156
+msgid "Ministère de la Culture: Vocabulaire des altérations"
+msgstr "Ministère de la Culture: Vocabulaire des altérations"
+
+#: src/Service/McDataTypeFactory.php:160
+msgid ""
+"Ministère de la Culture: Vocabulaire des domaines d'action ou objets des "
+"entités productrices d'archives"
+msgstr ""
+"Ministère de la Culture: Vocabulaire des domaines d'action ou objets des "
+"entités productrices d'archives"
+
+#: src/Service/McDataTypeFactory.php:164
+msgid ""
+"Ministère de la Culture: Vocabulaire pour les techniques photographiques"
+msgstr ""
+"Ministère de la Culture: Vocabulaire pour les techniques photographiques"
+
+#: src/Service/NomDataTypeFactory.php:12
+msgid "Nomenclature: All"
+msgstr "Nomenclature: Vše"
+
+#: src/Service/NomDataTypeFactory.php:16
+msgid "Nomenclature: Built Environment Objects"
+msgstr "Nomenclature: Objekty vystavěného prostředí"
+
+#: src/Service/NomDataTypeFactory.php:20
+msgid "Nomenclature: Furnishings"
+msgstr "Nomenclature: Vybavení a zařízení"
+
+#: src/Service/NomDataTypeFactory.php:24
+msgid "Nomenclature: Personal Objects"
+msgstr "Nomenclature: Osobní předměty"
+
+#: src/Service/NomDataTypeFactory.php:28
+msgid "Nomenclature: Tools & Equipment for Materials"
+msgstr "Nomenclature: Nástroje a vybavení pro práci s materiály"
+
+#: src/Service/NomDataTypeFactory.php:32
+msgid "Nomenclature: Tools & Equipment for Science & Technology"
+msgstr "Nomenclature: Nástroje a vybavení pro vědu a techniku"
+
+#: src/Service/NomDataTypeFactory.php:36
+msgid "Nomenclature: Tools & Equipment for Communication"
+msgstr "Nomenclature: Nástroje a vybavení pro komunikaci"
+
+#: src/Service/NomDataTypeFactory.php:40
+msgid "Nomenclature: Distribution & Transportation Objects"
+msgstr "Nomenclature: Objekty distribuce a dopravy"
+
+#: src/Service/NomDataTypeFactory.php:44
+msgid "Nomenclature: Communication Objects"
+msgstr "Nomenclature: Komunikační objekty"
+
+#: src/Service/NomDataTypeFactory.php:48
+msgid "Nomenclature: Recreational Objects"
+msgstr "Nomenclature: Rekreační předměty"
+
+#: src/Service/NomDataTypeFactory.php:52
+msgid "Nomenclature: Unclassifiable Objects"
+msgstr "Nomenclature: Nezařaditelné objekty"
+
+#: src/Service/NsDataTypeFactory.php:12
+msgid "Nuovo soggettario: Agenti: Organismi"
+msgstr "Nuovo soggettario: Agenti: Organismi"
+
+#: src/Service/NsDataTypeFactory.php:16
+msgid "Nuovo soggettario: Agenti: Organizzazioni"
+msgstr "Nuovo soggettario: Agenti: Organizzazioni"
+
+#: src/Service/NsDataTypeFactory.php:20
+msgid "Nuovo soggettario: Agenti: Persone e gruppi"
+msgstr "Nuovo soggettario: Agenti: Persone e gruppi"
+
+#: src/Service/NsDataTypeFactory.php:24
+msgid "Nuovo soggettario: Azioni: Attività"
+msgstr "Nuovo soggettario: Azioni: Attività"
+
+#: src/Service/NsDataTypeFactory.php:28
+msgid "Nuovo soggettario: Azioni: Discipline"
+msgstr "Nuovo soggettario: Azioni: Discipline"
+
+#: src/Service/NsDataTypeFactory.php:32
+msgid "Nuovo soggettario: Azioni: Processi"
+msgstr "Nuovo soggettario: Azioni: Processi"
+
+#: src/Service/NsDataTypeFactory.php:36
+msgid "Nuovo soggettario: Cose: Forme"
+msgstr "Nuovo soggettario: Cose: Forme"
+
+#: src/Service/NsDataTypeFactory.php:40
+msgid "Nuovo soggettario: Cose: Materia"
+msgstr "Nuovo soggettario: Cose: Materia"
+
+#: src/Service/NsDataTypeFactory.php:44
+msgid "Nuovo soggettario: Cose: Oggetti"
+msgstr "Nuovo soggettario: Cose: Oggetti"
+
+#: src/Service/NsDataTypeFactory.php:48
+msgid "Nuovo soggettario: Cose: Spazio"
+msgstr "Nuovo soggettario: Cose: Spazio"
+
+#: src/Service/NsDataTypeFactory.php:52
+msgid "Nuovo soggettario: Cose: Strumenti"
+msgstr "Nuovo soggettario: Cose: Strumenti"
+
+#: src/Service/NsDataTypeFactory.php:56
+msgid "Nuovo soggettario: Cose: Strutture"
+msgstr "Nuovo soggettario: Cose: Strutture"
+
+#: src/Service/NsDataTypeFactory.php:60
+msgid "Nuovo soggettario: Tempo"
+msgstr "Nuovo soggettario: Tempo"
+
+#: src/Service/TesaurosDataTypeFactory.php:12
+msgid "Tesauros: Diccionario de Bienes Culturales"
+msgstr "Tesauros: Diccionario de Bienes Culturales"
+
+#: src/Service/TesaurosDataTypeFactory.php:16
+msgid "Tesauros: Diccionario de Materias"
+msgstr "Tesauros: Diccionario de Materias"
+
+#: src/Service/TesaurosDataTypeFactory.php:20
+msgid "Tesauros: Diccionario de Técnicas"
+msgstr "Tesauros: Diccionario de Técnicas"
+
+#: src/Service/TesaurosDataTypeFactory.php:24
+msgid "Tesauros: Diccionario de Contextos Culturales"
+msgstr "Tesauros: Diccionario de Contextos Culturales"
+
+#: src/Service/TesaurosDataTypeFactory.php:28
+msgid "Tesauros: Diccionario Geográfico"
+msgstr "Tesauros: Diccionario Geográfico"
+
+#: src/Service/TesaurosDataTypeFactory.php:32
+msgid "Tesauros: Diccionario de Toponimia Histórica"
+msgstr "Tesauros: Diccionario de Toponimia Histórica"
+
+#: src/Service/TesaurosDataTypeFactory.php:36
+msgid "Tesauros: Diccionario de Cerámica"
+msgstr "Tesauros: Diccionario de Cerámica"
+
+#: src/Service/TesaurosDataTypeFactory.php:40
+msgid "Tesauros: Diccionario de Numismática"
+msgstr "Tesauros: Diccionario de Numismática"
+
+#: src/Service/TesaurosDataTypeFactory.php:44
+msgid "Tesauros: Diccionario de Mobiliario"
+msgstr "Tesauros: Diccionario de Mobiliario"
+
+#: src/DataType/Pactols/All.php:21
+msgid "Pactols: All thesaurus"
+msgstr "Pactols: Celý tezaurus"
+
+#: src/DataType/Pactols/Sujets.php:21
+msgid "Pactols: Sujets (Subject)"
+msgstr "Pactols: Sujets (Předmět)"
+
+#: src/DataType/RightsStatements/Rightsstatements.php:21
+msgid "RightsStatements.org: Rights statements for online cultural heritage"
+msgstr ""
+"RightsStatements.org: Prohlášení o právech pro online kulturní dědictví"
+
+#: src/DataType/Lc/Relators.php:24
+msgid "LC: MARC Relators"
+msgstr "LC: Kódy rolí MARC"
+
+#: src/DataType/Lc/All.php:21
+msgid "LC: All"
+msgstr "LC: Vše"
+
+#: src/DataType/Lc/Languages.php:24
+msgid "LC: MARC Languages"
+msgstr "LC: Jazyky MARC"
+
+#: src/DataType/Lc/Performancemediums.php:24
+msgid "LC: Medium of Performance Thesaurus for Music"
+msgstr "LC: Tezaurus obsazení pro hudbu"
+
+#: src/DataType/Lc/Subjects.php:24
+msgid "LC: Subject Headings"
+msgstr "LC: Předmětová hesla"
+
+#: src/DataType/Lc/Names.php:24
+msgid "LC: Name Authority File"
+msgstr "LC: Soubor jmenných autorit"
+
+#: src/DataType/Lc/Iso6392.php:24
+msgid "LC: ISO639-2 Languages"
+msgstr "LC: Jazyky ISO 639-2"
+
+#: src/DataType/Lc/Geographicareas.php:24
+msgid "LC: MARC Geographic Areas"
+msgstr "LC: Geografické oblasti MARC"
+
+#: src/DataType/Lc/Iso6391.php:24
+msgid "LC: ISO639-1 Languages"
+msgstr "LC: Jazyky ISO 639-1"
+
+#: src/DataType/Lc/Ethnographicterms.php:24
+msgid "LC: AFS Ethnographic Thesaurus"
+msgstr "LC: Etnografický tezaurus AFS"
+
+#: src/DataType/Lc/Graphicmaterials.php:24
+msgid "LC: Thesaurus for Graphic Materials"
+msgstr "LC: Tezaurus pro grafické materiály"
+
+#: src/DataType/Lc/Demographicterms.php:24
+msgid "LC: Demographic Group Terms"
+msgstr "LC: Termíny demografických skupin"
+
+#: src/DataType/Lc/Organizations.php:24
+msgid "LC: Cultural Heritage Organizations"
+msgstr "LC: Organizace kulturního dědictví"
+
+#: src/DataType/Lc/Childrenssubjects.php:24
+msgid "LC: Children's Subject Headings"
+msgstr "LC: Předmětová hesla pro děti"
+
+#: src/DataType/Lc/Genreforms.php:24
+msgid "LC: Genre/Form Terms"
+msgstr "LC: Žánrové/formální termíny"
+
+#: src/DataType/Lc/Iso6395.php:24
+msgid "LC: ISO639-5 Languages"
+msgstr "LC: Jazyky ISO 639-5"
+
+#: src/DataType/Lc/Classification.php:24
+msgid "LC: Classification"
+msgstr "LC: Klasifikace"
+
+#: src/DataType/Lc/Countries.php:24
+msgid "LC: MARC Countries"
+msgstr "LC: Země MARC"
+
+#: src/DataType/Lc/Rbmscv.php:24
+msgid "LC: Rare Materials Cataloging"
+msgstr "LC: Katalogizace vzácných materiálů"
+
+#: src/DataType/Cc/Cc.php:21
+msgid "Creative Commons (CC): Free, easy-to-use copyright licenses"
+msgstr ""
+"Creative Commons (CC): Bezplatné, snadno použitelné autorskoprávní licence"
+
+#: src/DataType/Thub/Thub.php:21
+msgid "Thesaurus de la Universitat de Barcelona (THUB)"
+msgstr "Thesaurus de la Universitat de Barcelona (THUB)"
+
+#: src/DataType/Orcid/Orcid.php:21
+msgid "ORCID: Open Researcher and Contributor ID"
+msgstr "ORCID: Open Researcher and Contributor ID"
+
+#: src/DataType/Geonames/Features.php:21
+msgid "Geonames: GeoNames features"
+msgstr "Geonames: Prvky GeoNames"
+
+#: src/DataType/Geonames/Geonames.php:24
+msgid "Geonames: The GeoNames geographical database"
+msgstr "Geonames: Geografická databáze GeoNames"
+
+#: src/DataType/Periodo/Periodo.php:21
+msgid ""
+"PeriodO: A gazetteer of period definitions for linking and visualizing data"
+msgstr "PeriodO: Rejstřík definic období pro propojování a vizualizaci dat"
+
+#: src/DataType/AbstractDataType.php:31
+msgid "Value Suggest"
+msgstr "Návrhy hodnot"
+
+#: src/DataType/Ror/Ror.php:21
+msgid "ROR: Research Organization Registry"
+msgstr "ROR: Research Organization Registry"
+
+#: src/DataType/Homosaurus/Homosaurus.php:21
+msgid "Homosaurus: an international LGBTQ linked data vocabulary"
+msgstr "Homosaurus: mezinárodní slovník propojených dat LGBTQ"
+
+#: src/DataType/Getty/Tgn.php:21
+msgid "Getty: Thesaurus of Geographic Names (TGN)"
+msgstr "Getty: Thesaurus of Geographic Names (TGN)"
+
+#: src/DataType/Getty/Ulan.php:21
+msgid "Getty: Union List of Artist Names (ULAN)"
+msgstr "Getty: Union List of Artist Names (ULAN)"
+
+#: src/DataType/Getty/Ia.php:21
+msgid "Getty: Iconography Authority (IA)"
+msgstr "Getty: Iconography Authority (IA)"
+
+#: src/DataType/Getty/Cona.php:21
+msgid "Getty: Cultural Objects Name Authority (CONA)"
+msgstr "Getty: Cultural Objects Name Authority (CONA)"
+
+#: src/DataType/Getty/Aat.php:21
+msgid "Getty: Art & Architecture Thesaurus (AAT)"
+msgstr "Getty: Art & Architecture Thesaurus (AAT)"
+
+#: src/DataType/Oclc/Fast.php:21
+msgid "OCLC: Faceted Application of Subject Terminologies (FAST)"
+msgstr "OCLC: Faceted Application of Subject Terminologies (FAST)"
+
+#: src/DataType/Oclc/Viaf.php:21
+msgid "OCLC: The Virtual International Authority File (VIAF)"
+msgstr "OCLC: The Virtual International Authority File (VIAF)"
+
+#: src/DataType/Dc/Classes.php:21
+msgid "Dublin Core: Classes"
+msgstr "Dublin Core: Třídy"
+
+#: src/DataType/Dc/Types.php:21
+msgid "Dublin Core: Types"
+msgstr "Dublin Core: Typy"
+
+#: src/DataType/Dc/Elements.php:21
+msgid "Dublin Core: Elements"
+msgstr "Dublin Core: Prvky"
+
+#: src/DataType/Dc/Terms.php:21
+msgid "Dublin Core: Terms"
+msgstr "Dublin Core: Termíny"
+
+#: src/DataType/Gnd/Gnd.php:21
+msgid "GND: Die Gemeinsame Normdatei"
+msgstr "GND: Die Gemeinsame Normdatei"
+
+#: src/Form/ConfigForm.php:26
+msgid "GeoNames username"
+msgstr "Uživatelské jméno GeoNames"
+
+#: src/Form/ConfigForm.php:28
+#, php-format
+msgid ""
+"GeoNames limits how many searches each username can make, so we recommend "
+"using your own. Get a free account at %s and enter its username here."
+msgstr ""
+"GeoNames omezuje počet vyhledávání pro každé uživatelské jméno, proto "
+"doporučujeme používat vlastní. Vytvořte si bezplatný účet na adrese %s a zde"
+" zadejte jeho uživatelské jméno."

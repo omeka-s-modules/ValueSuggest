@@ -1,4 +1,4 @@
-# ValueSuggest
+# Value Suggest
 
 Adds auto-suggest data types to resource templates using controlled vocabulary services.
 
@@ -20,7 +20,7 @@ This module includes the following vocabularies:
 
 - Creative Commons (CC)
 - Dublin Core
-- Gemeinsame Normdatie (GND)
+- Gemeinsame Normdatei (GND)
 - GeoNames
 - The Getty Vocabularies
 - Homosaurus
